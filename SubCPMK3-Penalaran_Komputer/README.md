@@ -94,8 +94,8 @@ subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'seaborn'])
 ### Menggunakan Jupyter Notebook Lokal
 1. Clone repository:
    ```bash
-   git clone https://github.com/<username>/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/Ariefw23/Penalaran-Komputer.git
+   cd Penalaran-Komputer
    ```
 
 2. Install dependencies:
